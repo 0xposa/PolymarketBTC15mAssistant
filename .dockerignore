@@ -1,0 +1,7 @@
+node_modules
+logs
+.env
+.env.*
+*.md
+!STRATEGY_LOG.md
+IDEAS.md
