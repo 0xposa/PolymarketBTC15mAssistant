@@ -21,7 +21,8 @@ It combines:
 ### 1) Clone the repository
 
 ```bash
-git clone https://github.com/FrondEnt/PolymarketBTC15mAssistant.git
+git clone https://github.com/0xposa/PolymarketBTC15mAssistant.git
+cd PolymarketBTC15mAssistant
 ```
 
 Alternative (no git):
@@ -39,9 +40,15 @@ Then open a terminal in the project folder.
 npm install
 ```
 
-### 3) (Optional) Set environment variables
+### 3) Create the `.env` file
 
-You can run without extra config (defaults are included), but for more stable Chainlink fallback it’s recommended to set at least one Polygon RPC.
+`npm start` loads `.env` automatically, so the file must exist even if it is empty:
+
+```bash
+cp .env.example .env
+```
+
+Defaults are included. For a more stable Chainlink fallback it is recommended to set at least one Polygon RPC in `.env` or in your shell.
 
 #### Windows PowerShell (current terminal session)
 
@@ -174,6 +181,14 @@ Example:
 
 ```bash
 npm start
+```
+
+Other entry points:
+
+```bash
+npm run start:5m          # BTC 5-minute markets
+npm run start:dashboard   # log/dashboard server
+npm run report            # strategy report
 ```
 
 ### Stop
